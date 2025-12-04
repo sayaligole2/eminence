@@ -1,0 +1,225 @@
+/* Header CSS */
+.brand-title {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    color: #d62839;
+    font-size: 2rem;
+}
+.tagline {
+    font-size: 0.85rem;
+}
+.nav-link {
+    font-weight: 600;
+    color: #000;
+}
+.nav-link:hover {
+    color: #d62839;
+}
+
+/* Footer CSS */
+.footer-logo {
+	font-family: "Georgia", serif;
+	font-style: italic;
+	color: #d62839; /* red like image */
+	font-size: 2rem;
+}
+.footer-menu li {
+	margin-bottom: 6px;
+}
+.footer-menu a {
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 500;
+}
+.footer-menu a.active,
+.footer-menu a:hover {
+	color: #d62839; /* highlight red */
+}
+
+
+.services-section {
+  background: linear-gradient(
+    180deg,
+    #0A3D62 0%,
+    #3E6386 20%,
+    #6BA3B7 50%,
+    #6CC6C4 70%,
+    #C7F4EF 100%
+  );
+  padding-bottom: 140px;
+  position: relative;
+  color: white;
+}
+
+.services-title {
+  font-size: 150px;
+  font-weight: 700;
+  opacity: 0.35;
+  text-align: center;
+  padding-top: 40px;
+  margin-bottom: 60px;
+}
+
+/* Slick Slider Container */
+.services-slider {
+  width: 100%;
+  overflow: visible;
+  padding-top: 60px;
+  position: relative;
+}
+
+/* Each slide */
+.service-slide {
+  width: 350px; /* Slick will control width automatically */
+  position: relative;
+  display: inline-block; /* required for margin spacing */
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  margin-right: 80px; /* equivalent to spaceBetween in Swiper */
+}
+
+/* Remove margin on last slide */
+.service-slide:last-child {
+  margin-right: 0;
+}
+
+/* Horizontal Timeline Line */
+.services-slider::before {
+  content: "";
+  position: absolute;
+  top: 160px;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px dashed rgba(255,255,255,0.5);
+  z-index: 1;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 148px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px;
+  height: 26px;
+  background: #B20832;
+  border: 2px solid white;
+  border-radius: 50%;
+  z-index: 5;
+}
+
+.big-number {
+  font-size: 90px;
+  font-weight: 700;
+  opacity: 0.35;
+  margin-bottom: 50px;
+}
+
+.service-icon {
+  width: 70px;
+  margin-bottom: 20px;
+}
+
+.service-title {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.service-title.muted {
+  opacity: 0.5;
+}
+
+/* Navigation Buttons */
+.services-prev,
+.services-next {
+  position: absolute;
+  bottom: 0;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.services-prev {
+  left: 45%;
+  background: white;
+  color: black;
+}
+
+.services-next {
+  left: 53%;
+  background: black;
+  color: white;
+}
+
+/* Page Counter */
+.page-count {
+  position: absolute;
+  bottom: 0;
+  left: 60%;
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+.service-block {
+  position: relative;
+  overflow: hidden; /* ensures overlay stays inside card */
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Overlay styling */
+.service-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75); /* dark overlay */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  padding: 20px;
+  pointer-events: none; /* prevent hover issues */
+}
+
+/* Show overlay on hover */
+.service-slide:hover .service-content,
+.slick-slide.slick-active:hover .service-content {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Optional: hide original title/icon when overlay is active */
+.service-block img,
+.big-number,
+.service-title:not(.overlay) {
+  transition: opacity 0.3s ease;
+}
+
+.service-slide:hover img,
+.service-slide:hover .big-number,
+.service-slide:hover .service-title:not(.overlay) {
+  opacity: 0.2; /* fade out background content */
+}
+
+.service-content {
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.service-slide:hover .service-content {
+  transform: translateY(0);
+}
+
+
+
